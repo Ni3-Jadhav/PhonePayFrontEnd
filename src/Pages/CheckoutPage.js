@@ -35,7 +35,7 @@ const CheckoutPage = () => {
         console.log(checkoutPayData);
         
        try {
-        await axios.post('https://phonepaybackend-yhyt.onrender.com//payOrder',checkoutPayData).then(res => {
+        await axios.post('https://phonepaybackend-yhyt.onrender.com/payOrder',checkoutPayData).then(res => {
           console.log(res.data);
           if(res.data.success === true){
             window.location.href = res.data.data.instrumentResponse.redirectInfo.url

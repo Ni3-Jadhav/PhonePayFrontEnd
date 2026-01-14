@@ -15,7 +15,7 @@ const PayHistory = () => {
   
       const fetchPayments = async () => {
         try {
-          const response = await axios.get('https://phonepaybackend-yhyt.onrender.com//payHistory');
+          const response = await axios.get('https://phonepaybackend-yhyt.onrender.com/payHistory');
           setPayments(response.data);
           setLoading(false);
         } catch (err) {
